@@ -31,10 +31,9 @@ Nexus es un ecosistema de inteligencia artificial avanzada diseñado con una est
 1. **Clonar el repositorio:**
    ```bash
    git clone https://github.com/ManuelCarrasco28/Nexus-IA-Asistente.git
-   cd mi-chatbot
    ```
 
-2. **Instalar dependencias:**
+2. **Instalar dependencias dentro de Nexus-IA-Asistente**
    ```bash
    npm install
    ```
